@@ -49,7 +49,7 @@ A chaque échéance, chaque trinôme devra présenter son projet et faire une d�
 devez rendre le rapport lié à la version livrée. Votre projet sera évalué en fonction des choix techniques que vous
 effectuerez, de la qualité technique du code produit, de la qualité de la documentation, de son respect du sujet, du
 respect des échéances, de l’ergonomie de votre application et de son allure générale.
-De plus, vous devrez envoyer votre rapport et vos sources par email à l’adresse suivante : cedric.teyssie@irit.fr .
+De plus, vous devrez envoyer votre rapport et vos sources par email à l’adresse suivante : cedric[dot]teyssie[at]irit[dot]fr .
 Tout retard dans la fourniture des livrables sera sanctionné dans l’évaluation.
 Vos livrables pourront être soumis à évaluation d’outils détectant différentes formes de plagiat.
 
