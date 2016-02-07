@@ -1,4 +1,11 @@
 * [Sujet](https://github.com/emeric254/Java-STRI-S4/wiki#sujet)
+  * [introduction](https://github.com/emeric254/Java-STRI-S4/wiki#introduction)
+  * [version 1](https://github.com/emeric254/Java-STRI-S4/wiki#version-1--base)
+  * [version 2](https://github.com/emeric254/Java-STRI-S4/wiki#version-2--messagerie-inline)
+  * [version 3](https://github.com/emeric254/Java-STRI-S4/wiki#version-3--challenge)
 * [Travail attendu](https://github.com/emeric254/Java-STRI-S4/wiki#organisation-du-projet-et-travail-attendu)
+  * [partie 1](https://github.com/emeric254/Java-STRI-S4/wiki#partie-i--conception-de-lapplication)
+  * [partie 2](https://github.com/emeric254/Java-STRI-S4/wiki#partie-ii--d%C3%A9veloppement-dune-maquette-de-lapplication)
+  * [evaluation](https://github.com/emeric254/Java-STRI-S4/wiki#%C3%89valuation)
 * [Dates rendus](https://github.com/emeric254/Java-STRI-S4/wiki#date-de-d%C3%A9p%C3%B4t-de-rendus)
 
